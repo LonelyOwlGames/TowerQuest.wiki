@@ -14,5 +14,5 @@ Once the placement is considered valid by meeting the previous conditions, I res
 
 ![main_large (1)](https://github.com/LonelyOwlGames/TowerQuest/assets/142066197/f60f64fb-b80c-467f-b30e-bd7412e8f9d1)
 
-
+That I like most about this method that stands out to me, is how naturally the edge tiles are merged into the dungeon to create this effect of going from floor level, to shallow, then deeper levels. Once I implement a Perlin or Simplex noise gradient map for lighting, I think this will further exacerbate this effect.
 
